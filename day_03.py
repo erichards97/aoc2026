@@ -1,5 +1,6 @@
 from collections import defaultdict
 
+
 # In hindsight the two-pointer approach would have been simpler for part1,
 # but keeping this implementation as an interesting alternative
 def part1(puzzle):
