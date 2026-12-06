@@ -26,7 +26,7 @@ def main():
     print(f"Part 1: {result_one} (Execution Time: {time.perf_counter() - start_time:.6f} seconds)")
 
     if str(result_one) != expected[0]:
-        print(f"Part 1 result does not match expected value ({expected[0]})!")
+        print(f"Part 1 result ({result_one}) does not match expected value ({expected[0]})!")
 
     ### Part two
     if (puzzle_two := Path(f"puzzles/day_{day_string}_2.txt")).exists():  # Re-use puzzle from part one if they're the same
@@ -36,7 +36,7 @@ def main():
     result_two = day.part2(puzzle, shared)
 
     if str(result_two) != expected[1]:
-        print(f"Part 2 result does not match expected value ({expected[1]})!")
+        print(f"Part 2 result ({result_two}) does not match expected value ({expected[1]})!")
     print(f"Part 2: {result_two} (Execution Time: {time.perf_counter() - second_start_time:.6f} seconds)")
 
 
